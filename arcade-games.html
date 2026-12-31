@@ -23,6 +23,7 @@
 
 
   <link rel="stylesheet" href="css/arcade-styles.css">
+  <link rel="stylesheet" href="css/arcade-room.css">
   <link rel="stylesheet" href="css/game-pages.css">
 
 
@@ -60,6 +61,14 @@
 		    <div class="logo-text primary-neon">BERUKE ARCADE</div>
 		    <div class="logo-lines"></div>
 		  </div>
+      <button id="enter-arcade" type="button" aria-haspopup="dialog" hidden>
+        <svg viewBox="0 0 24 24" width="26" height="26" fill="currentColor" aria-hidden="true">
+          <path d="M10 1h4v2h2v4h-2v2h-1v5h-2V9h-1V7H8V3h2zm-7 9h4v2H3zm14 0h4v2h-4zM2 13h7v2h6v-2h7v3h1v6H1v-6h1zm2 5v2h16v-2z" fill-rule="evenodd"/>
+        </svg>
+        <span>Enter Arcade</span>
+        <b>3D</b>
+      </button>
+      <p id="room-message" role="status" hidden></p>
 		</div>
 
 
@@ -76,7 +85,7 @@
       </div>
       <div class="portfolio-trailer-player">
         <iframe
-          src="https://www.youtube-nocookie.com/embed/-05bP6pxZmw?autoplay=0&amp;rel=0&amp;playsinline=1"
+          src="https://www.youtube-nocookie.com/embed/-05bP6pxZmw?autoplay=0&amp;rel=0&amp;playsinline=1&amp;enablejsapi=1"
           title="Beruke Games: Arcade Clash | 2026 Game Portfolio Trailer"
           width="560"
           height="315"
@@ -215,6 +224,32 @@
   </div>
 
 
+  <dialog id="arcade-room" aria-labelledby="enter-arcade">
+    <div class="room-view">
+      <div class="room-shade"></div>
+      <div class="room-bar">
+        <button type="button" id="room-back"><i class="fas fa-arrow-left" aria-hidden="true"></i> <span>Exit</span></button>
+        <label id="room-index">
+          <i class="fas fa-th" aria-hidden="true"></i> <span>Games</span>
+          <select id="room-games" aria-label="Go to a cabinet"></select>
+        </label>
+        <a id="room-external" target="_blank" rel="noopener noreferrer" hidden>
+          <i class="fas fa-up-right-from-square" aria-hidden="true"></i> <span>New tab</span>
+        </a>
+        <button type="button" id="room-expand" aria-pressed="false" hidden><i class="fas fa-expand" aria-hidden="true"></i></button>
+        <div class="room-credits" aria-hidden="true"><span class="room-token"></span>∞</div>
+        <button type="button" id="room-audio" aria-label="Arcade sounds" aria-pressed="true"><i class="fas fa-volume-high" aria-hidden="true"></i></button>
+      </div>
+      <div id="room-help"></div>
+      <button id="room-resume" type="button" hidden><i class="fas fa-play" aria-hidden="true"></i><span></span></button>
+      <button type="button" id="room-target" hidden></button>
+      <button type="button" id="room-insert" hidden><span class="room-token"></span><span>Insert coin</span></button>
+      <span class="room-token" id="room-drop" hidden></span>
+      <div id="room-title" hidden></div>
+      <div id="room-screen" hidden></div>
+      <div id="room-status" role="status"></div>
+    </div>
+  </dialog>
   <script src="js/arcade.js"></script>
   <script src="js/components.js"></script>
 </body>

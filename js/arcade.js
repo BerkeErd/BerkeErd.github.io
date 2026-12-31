@@ -67,6 +67,7 @@ const projectDetails = {
   "stick-slasher": {
     name: "Stick Slasher",
     image: "https://cdn.cloudflare.steamstatic.com/steam/apps/2549950/header.jpg?t=1693580140",
+    arcadeImage: "images/arcade/stick-slasher.webp",
     description: "Stick Slasher is a chaotic physics-based 2D fighting game where every swing can disarm, dismember, or send enemies flying.",
     hookOverride: "Stick Slasher is a chaotic physics-based 2D fighting game where every swing can disarm, dismember, or send enemies flying. Survive increasingly dangerous waves, show mercy to defeated enemies, and compete for high scores across multiple platforms.",
     googlePlay: "https://play.google.com/store/apps/details?id=com.BerukeGames.StickSlasher",
@@ -107,6 +108,7 @@ const projectDetails = {
   "turkiye-tahmin": {
     name: "Türkiye Tahmin",
     image: "images/TurkiyeTahmin/turkiye-tahmin-cover.png",
+    arcadeImage: "images/arcade/turkiye-tahmin.webp",
     description: "A free browser-based statistics guessing game built around real data from Türkiye. Its 34,000+ question pool is generated from current datasets covering population, names, migration, education, geography, and the economy, with daily challenges, mixed rounds, an endless mode, and Türkiyedle.",
     googlePlay: "#",
     steam: "#",
@@ -272,6 +274,7 @@ const projectDetails = {
   "timeloop-traffic": {
     name: "TimeLoop Traffic",
     image: "https://play-lh.googleusercontent.com/BjNVTvEkKtDVvRgOhcy0MltQQTQj-A7aYpBT315xHNxvdXEGUs1ImmBKLJ4uBW9dlRM=w416-h235-rw",
+    arcadeImage: "images/arcade/timeloop-traffic.webp",
     description: "Every completed route creates a clone that repeats your previous drive, gradually filling the city with traffic made from your own past runs.",
     googlePlay: "#",
     steam: "#",
@@ -300,6 +303,7 @@ const projectDetails = {
   "rgb-square": {
     name: "RGB Square",
     image: "https://img.itch.zone/aW1nLzEyNTE0NTgwLnBuZw==/315x250%23c/Z1jLbC.png",
+    arcadeImage: "images/arcade/rgb-square.webp",
     description: "Balance red, green, and blue to reshape your character’s stats and abilities while color-draining enemies force you to adapt.",
     googlePlay: "#",
     steam: "#",
@@ -341,6 +345,7 @@ const projectDetails = {
   "mystiCloned": {
     name: "MystiCloned",
     image: "https://cdn.magarajam.com/content/1700659987242751483734888.jpeg",
+    arcadeImage: "images/arcade/mysticloned.webp",
     description: "Developed in 72 hours for Magara Jam 2023, this game is a 2D Puzzle where you solve various puzzles by creating clones. You can swap places with your clones or freeze them to navigate through the challenges.",
     googlePlay: "#",
     steam: "#",
@@ -361,6 +366,7 @@ const projectDetails = {
   "junkman-Driver": {
     name: "Junkman Driver",
     image: "https://img.itch.zone/aW1hZ2UvMjQ2OTgzMi8xNDc4NDgzOC5qcGc=/347x500/T9EE32.jpg",
+    arcadeImage: "images/arcade/junkman-driver.webp",
     description: "Drive a garbage-collecting car, tether scrap behind you, sell it for nitro, and swing the load into pursuing police.",
     googlePlay: "#",
     steam: "#",
@@ -381,6 +387,7 @@ const projectDetails = {
   "potion-mutation": {
     name: "Potion Mutation",
     image: "https://img.itch.zone/aW1nLzE0ODU2ODg4LnBuZw==/315x250%23c/4kcdSm.png",
+    arcadeImage: "images/arcade/potion-mutation.webp",
     description: "A three-day elemental puzzle where thrown potions mutate a creature’s stats and defenses, helping it survive hazards it could not pass before.",
     googlePlay: "#",
     steam: "#",
@@ -401,11 +408,12 @@ const projectDetails = {
   "Koy-Lideri": {
     name: "Köy Lideri",
     image: "https://img.itch.zone/aW1nLzE1MTQ2MjIwLnBuZw==/315x250%23c/DYARIg.png",
+    arcadeImage: "images/arcade/koy-lideri.webp",
     description: "A technical prototype built to test AI-driven gameplay systems inside Unity. You play as a village leader whose decisions are shaped by AI-generated responses and events. Playable in the browser on itch.io; Turkish only.",
     googlePlay: "#",
     steam: "#",
     itch: "https://beruke.itch.io/ky-lideri-yapay-zeka-oyunu",
-    webGL: "#",
+    webGL: "https://itch.io/embed-upload/17914584?color=000000",
     youtube: "#",
     additionalImages: [],
     cabinetColor: "#FFFFFF",
@@ -425,11 +433,12 @@ const projectDetails = {
   "Dugum": {
     name: "Düğüm",
     image: "https://img.itch.zone/aW1nLzE2MjAzOTYxLmpwZWc=/347x500/rjbYQf.jpeg",
+    arcadeImage: "images/arcade/dugum.webp",
     description: "Düğüm is a puzzle game developed in 48 hours for Boğaziçi Game Jam 24. The game revolves around the theme of knots, where the trails you leave behind form complex patterns. You must guide your character to create these patterns while avoiding collisions with trails of the same color. Earning points requires strategic, quick movements and passing through different colored trails.",
     googlePlay: "#",
     steam: "#",
     itch: "https://beruke.itch.io/dm",
-    webGL: "#",
+    webGL: "https://itch.io/embed-upload/10457977?color=000000",
     youtube: "https://www.youtube.com/embed/RTvjWkhlqmk",
     additionalImages: [],
     cabinetColor: "#000000",
@@ -496,6 +505,7 @@ const projectDetails = {
   "Cat-Race-Final": {
     name: "Purrfect Race",
     image: "https://play-lh.googleusercontent.com/u_3UcS4BdU_7n11o470ZvPbBVj1FvH4w7pQx1BJXGsIY3qc8JbtgoYdAso0wwhS--d4=w240-h480-rw",
+    arcadeImage: "images/arcade/purrfect-race.webp",
     description: "Buy, train, and breed cats with different stats and abilities, enter them in races, or predict the winner to earn rewards.",
     googlePlay: "https://play.google.com/store/apps/details?id=com.BerukeGames.PurrfectRaceTurboPawsChamps",
     steam: "#",
@@ -618,6 +628,13 @@ const STATUS_COLORS = {
 
 let scene, camera, renderer;
 let particles, particleSystem;
+let backgroundFrame;
+
+function browserGameUrl(game) {
+  if (game.webGL && game.webGL !== '#') return game.webGL;
+  if (game.browserPlayable && game.website && game.website !== '#') return game.website;
+  return game.playgama && game.playgama !== '#' ? game.playgama : null;
+}
 
 function buildLinkButtons(game) {
   const frag = document.createDocumentFragment();
@@ -715,8 +732,7 @@ function initWebGL() {
     antialias: true,
     alpha: true
   });
-  renderer.setSize(window.innerWidth, window.innerHeight);
-  renderer.setPixelRatio(window.devicePixelRatio);
+  onWindowResize();
 
   const particlesGeometry = new THREE.BufferGeometry();
   const particleCount = 300; // Performans için sayıyı ayarlayabilirsiniz
@@ -761,18 +777,86 @@ function initWebGL() {
 }
 
 function onWindowResize() {
+  if (document.getElementById('arcade-room').open) return;
   camera.aspect = window.innerWidth / window.innerHeight;
   camera.updateProjectionMatrix();
+  renderer.setPixelRatio(Math.min(window.devicePixelRatio, 1.5));
   renderer.setSize(window.innerWidth, window.innerHeight);
 }
 
 function animate() {
-  requestAnimationFrame(animate);
+  backgroundFrame = requestAnimationFrame(animate);
 
   particleSystem.rotation.x += 0.0003;
   particleSystem.rotation.y += 0.0003;
 
   renderer.render(scene, camera);
+}
+
+// Small same-origin copies keep the WebGL canvas usable even when a game's
+// original image host disallows cross-origin textures.
+async function withCabinetImage(game) {
+  if (!game.arcadeImage) return game;
+  const screenImage = new Image();
+  screenImage.src = game.arcadeImage;
+  try {
+    await screenImage.decode();
+    return { ...game, screenImage };
+  } catch {
+    return game;
+  }
+}
+
+function setupArcadeRoom() {
+  const enter = document.getElementById('enter-arcade');
+  const room = document.getElementById('arcade-room');
+  const message = document.getElementById('room-message');
+  const tr = navigator.language.toLowerCase().startsWith('tr');
+  const games = Object.entries(projectDetails)
+    .filter(([, game]) => browserGameUrl(game))
+    .map(([id, game]) => ({ ...game, id, url: browserGameUrl(game) }));
+  if (!games.length || !room.showModal) return;
+  if (tr) {
+    enter.lang = room.lang = 'tr';
+    enter.querySelector('span').textContent = "Arcade’e gir";
+  }
+  enter.hidden = false;
+  enter.addEventListener('click', async () => {
+    enter.disabled = true;
+    message.hidden = true;
+    try {
+      const [{ openArcade }, cabinets] = await Promise.all([
+        import('./arcade-room.js'),
+        Promise.all(games.map(withCabinetImage))
+      ]);
+      room.showModal();
+      cancelAnimationFrame(backgroundFrame);
+      const canvas = renderer.domElement;
+      const originalParent = canvas.parentNode;
+      const next = canvas.nextSibling;
+      room.addEventListener('close', () => {
+        originalParent.insertBefore(canvas, next);
+        document.body.classList.remove('room-open');
+        onWindowResize();
+        animate();
+        enter.disabled = false;
+        enter.focus({ preventScroll: true });
+      }, { once: true });
+      const trailer = document.querySelector('.portfolio-trailer-player iframe');
+      trailer?.contentWindow.postMessage(JSON.stringify({ event: 'command', func: 'pauseVideo', args: [] }),
+        'https://www.youtube-nocookie.com');
+      document.body.classList.add('room-open');
+      room.querySelector('.room-view').prepend(canvas);
+      openArcade({ room, renderer, games: cabinets, tr });
+    } catch (error) {
+      if (room.open) room.close();
+      enter.disabled = false;
+      message.textContent = tr ? 'Salon yüklenemedi. Aşağıdaki oyunları deneyebilirsin.' :
+        'The room could not load. You can still play the games below.';
+      message.hidden = false;
+      console.error(error);
+    }
+  });
 }
 
 function createArcadeCabinets() {
@@ -844,7 +928,7 @@ function filterCabinets() {
     // the rest match the categories array (featured / jam / archive).
     const matchesFilter =
       currentFilter === 'all' ||
-      (currentFilter === 'web' && (project.webGL !== '#' || project.browserPlayable === true || (project.playgama && project.playgama !== '#'))) ||
+      (currentFilter === 'web' && !!browserGameUrl(project)) ||
       (currentFilter === 'mobile' && project.googlePlay !== '#') ||
       categories.includes(currentFilter);
     const matchesLanguage = !englishOnly || !project.turkish;
@@ -998,7 +1082,12 @@ function showLightbox(imgSrc) {
 }
 
 document.addEventListener('DOMContentLoaded', function() {
-  initWebGL();
+  try {
+    initWebGL();
+    setupArcadeRoom();
+  } catch (error) {
+    console.warn('3D arcade unavailable', error);
+  }
 
   createArcadeCabinets(); gsap.set('.arcade-container', { visibility: 'visible' });
 
